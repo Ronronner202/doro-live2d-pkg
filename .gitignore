@@ -1,0 +1,15 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Local temporary / working files
+*.log
+*.tmp
+assets-src/
+scratch/
+node_modules/
+.env
+.env.*

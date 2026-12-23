@@ -1,0 +1,401 @@
+{
+  "schema": 1,
+  "id": "doro",
+  "creator": {
+    "name": "Ronronner202",
+    "url": "https://github.com/Ronronner202/doro-live2d-pkg"
+  },
+  "order": 100,
+  "accent": "#F28CB1",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "light": {
+      "dir": [
+        -0.24,
+        -0.36,
+        0.9
+      ],
+      "softCast": true,
+      "maxReach": 1.6
+    },
+    "bangsShadow": {
+      "alpha": 0.17,
+      "offsetY": 10,
+      "depth": 32
+    },
+    "backHairShadow": {
+      "alpha": 0.24,
+      "offsetX": 0,
+      "offsetY": 8,
+      "soft": 26,
+      "depth": {
+        "face": 90,
+        "side": 60,
+        "bangs": 100
+      }
+    },
+    "collarTop": 0.41,
+    "neckShadow": {
+      "alpha": 0.14,
+      "soft": 28,
+      "color": [
+        0.54,
+        0.45,
+        0.5
+      ],
+      "depth": {
+        "face": 64,
+        "side": 40
+      }
+    },
+    "torsoTurn": {
+      "front": 0.3,
+      "clavicle": 0.08
+    },
+    "eyeJelly": {
+      "gain": 1.8
+    },
+    "noseProfile": false,
+    "lashBend": true,
+    "eyeGaze": {
+      "irisX": 11,
+      "irisUpY": 5,
+      "irisDownY": 7,
+      "pupilX": 11,
+      "pupilUpY": 5,
+      "pupilDownY": 7,
+      "highlightMainX": 11.5,
+      "highlightMainY": 6,
+      "highlightSubX": 10,
+      "highlightSubY": 5.5
+    }
+  },
+  "expressions": [
+    {
+      "id": "crying",
+      "name": "Crying",
+      "nameZh": "委屈哭哭",
+      "accent": "#8AA8F8",
+      "description": "招牌大滴眼泪溢满眼眶 + 委屈波浪嘴 + 八字眉",
+      "keywords": "哭 哭哭 委屈 眼泪 流泪 cry crying tears sad doro",
+      "params": {
+        "ParamEyeLOpen": 0.92,
+        "ParamEyeROpen": 0.92,
+        "ParamEyeLSmile": 0.18,
+        "ParamEyeRSmile": 0.18,
+        "ParamBrowLY": 0.25,
+        "ParamBrowRY": 0.25,
+        "ParamBrowLAngle": 0.85,
+        "ParamBrowRAngle": 0.85,
+        "ParamBrowLForm": -0.55,
+        "ParamBrowRForm": -0.55,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": -0.8,
+        "ParamCheek": 0.9,
+        "ParamAngleY": -6,
+        "ParamAngleZ": -5
+      },
+      "partVisibility": {
+        "expr_tears_sad": true,
+        "mouth_wavy_sad": true,
+        "mouth_closed": false
+      }
+    },
+    {
+      "id": "blep",
+      "name": "Blep",
+      "nameZh": "俏皮吐舌",
+      "accent": "#FB7185",
+      "description": "单眼眨眼 + 俏皮吐小粉舌 + 歪头卖萌",
+      "keywords": "吐舌 卖萌 调皮 眨眼 blep tongue wink cute doro",
+      "params": {
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 1.05,
+        "ParamEyeLSmile": 1,
+        "ParamEyeRSmile": 0.35,
+        "ParamBrowLY": 0.35,
+        "ParamBrowRY": 0.55,
+        "ParamBrowLAngle": 0.25,
+        "ParamBrowRAngle": 0.15,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0.85,
+        "ParamMouthTongueOut": 1,
+        "ParamCheek": 0.72,
+        "ParamAngleZ": 9
+      }
+    },
+    {
+      "id": "love",
+      "name": "Love",
+      "nameZh": "心动爱心",
+      "accent": "#F43F5E",
+      "description": "双眼粉红大爱心 + 满脸樱花红晕 + 开心微笑",
+      "keywords": "爱心 心动 喜欢 恋爱 犯花痴 love heart crush doro",
+      "params": {
+        "ParamEyeLOpen": 1.12,
+        "ParamEyeROpen": 1.12,
+        "ParamEyeLSmile": 0.35,
+        "ParamEyeRSmile": 0.35,
+        "ParamBrowLY": 0.55,
+        "ParamBrowRY": 0.55,
+        "ParamBrowLAngle": 0.35,
+        "ParamBrowRAngle": 0.35,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0.9,
+        "ParamCheek": 1,
+        "ParamAngleZ": -6
+      },
+      "partVisibility": {
+        "eye_R_heart_happy": true,
+        "eye_L_heart_happy": true,
+        "eye_R_highlight_main": false,
+        "eye_L_highlight_main": false
+      }
+    },
+    {
+      "id": "sparkle",
+      "name": "Sparkle",
+      "nameZh": "欧皇闪耀",
+      "accent": "#F59E0B",
+      "description": "闪亮四芒星星眼 + 脸周星芒特效 + 开心大笑",
+      "keywords": "闪耀 欧皇 星星 开心 兴奋 sparkle starry joy doro",
+      "params": {
+        "ParamEyeLOpen": 1.16,
+        "ParamEyeROpen": 1.16,
+        "ParamEyeLSmile": 0.4,
+        "ParamEyeRSmile": 0.4,
+        "ParamEyeStarry": 1,
+        "ParamBrowLY": 0.72,
+        "ParamBrowRY": 0.72,
+        "ParamBrowLAngle": 0.25,
+        "ParamBrowRAngle": 0.25,
+        "ParamMouthOpenY": 0.88,
+        "ParamMouthForm": 1,
+        "ParamCheek": 0.85,
+        "ParamAngleY": 5
+      },
+      "partVisibility": {
+        "expr_sparkle_happy": true
+      }
+    },
+    {
+      "id": "angry",
+      "name": "Angry",
+      "nameZh": "气鼓鼓",
+      "accent": "#EF4444",
+      "description": "额角青筋 + 倒八字怒眉 + 鼓腮嘟嘴",
+      "keywords": "生气 气鼓鼓 愤怒 青筋 angry mad vein pout doro",
+      "params": {
+        "ParamEyeLOpen": 0.86,
+        "ParamEyeROpen": 0.86,
+        "ParamBrowLY": -0.65,
+        "ParamBrowRY": -0.65,
+        "ParamBrowLAngle": -0.95,
+        "ParamBrowRAngle": -0.95,
+        "ParamBrowLForm": -0.8,
+        "ParamBrowRForm": -0.8,
+        "ParamMouthOpenY": 0.16,
+        "ParamMouthForm": -0.75,
+        "ParamMouthPucker": 0.95,
+        "ParamCheekPuff": 0.95,
+        "ParamCheek": 0.75,
+        "ParamAngleY": -4
+      },
+      "partVisibility": {
+        "expr_anger_angry": true
+      }
+    },
+    {
+      "id": "sweat",
+      "name": "Sweat",
+      "nameZh": "流汗无语",
+      "accent": "#38BDF8",
+      "description": "额角蓝汗滴 + 尴尬斜视 + 勉强微笑",
+      "keywords": "流汗 尴尬 无语 汗颜 sweat awkward nervous doro",
+      "params": {
+        "ParamEyeLOpen": 0.76,
+        "ParamEyeROpen": 0.76,
+        "ParamEyeBallX": 0.78,
+        "ParamEyeBallY": 0.12,
+        "ParamBrowLY": 0.18,
+        "ParamBrowRY": 0.18,
+        "ParamBrowLAngle": 0.6,
+        "ParamBrowRAngle": 0.6,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": -0.25,
+        "ParamMouthX": -0.35,
+        "ParamCheek": 0.35,
+        "ParamAngleZ": 6
+      },
+      "partVisibility": {
+        "expr_sweat_shock": true
+      }
+    },
+    {
+      "id": "dizzy",
+      "name": "Dizzy",
+      "nameZh": "晕头转向",
+      "accent": "#A855F7",
+      "description": "经典螺旋蚊香眼 + 张嘴犯迷糊 + 歪头",
+      "keywords": "晕 蚊香眼 眩晕 迷糊 dizzy spiral confused doro",
+      "params": {
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamBrowLY": 0.4,
+        "ParamBrowRY": -0.2,
+        "ParamBrowLAngle": 0.6,
+        "ParamBrowRAngle": 0.6,
+        "ParamMouthOpenY": 0.72,
+        "ParamMouthForm": -0.25,
+        "ParamMouthFunnel": 0.4,
+        "ParamCheek": 0.6,
+        "ParamAngleZ": 13
+      },
+      "partVisibility": {
+        "expr_dizzy_shock": true,
+        "eye_R_sclera": false,
+        "eye_L_sclera": false,
+        "eye_R_iris": false,
+        "eye_L_iris": false,
+        "eye_R_highlight_main": false,
+        "eye_L_highlight_main": false,
+        "eye_R_highlight_sub": false,
+        "eye_L_highlight_sub": false,
+        "eye_R_lashes_upper": false,
+        "eye_L_lashes_upper": false,
+        "eye_R_lashes_lower": false,
+        "eye_L_lashes_lower": false
+      }
+    },
+    {
+      "id": "blank",
+      "name": "Blank",
+      "nameZh": "呆滞放空",
+      "accent": "#94A3B8",
+      "description": "灵魂出窍豆豆眼 + 经典 Doro 放空表情",
+      "keywords": "呆滞 放空 豆豆眼 震惊 懵逼 blank stare shock meme doro",
+      "params": {
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamBrowLY": 0.65,
+        "ParamBrowRY": 0.65,
+        "ParamMouthOpenY": 0.2,
+        "ParamMouthPucker": 0.95,
+        "ParamMouthForm": -0.4,
+        "ParamCheek": 0.05
+      },
+      "partVisibility": {
+        "expr_blank_shock": true,
+        "eye_R_sclera": false,
+        "eye_L_sclera": false,
+        "eye_R_iris": false,
+        "eye_L_iris": false,
+        "eye_R_highlight_main": false,
+        "eye_L_highlight_main": false,
+        "eye_R_highlight_sub": false,
+        "eye_L_highlight_sub": false,
+        "eye_R_lashes_upper": false,
+        "eye_L_lashes_upper": false,
+        "eye_R_lashes_lower": false,
+        "eye_L_lashes_lower": false
+      }
+    },
+    {
+      "id": "gloom",
+      "name": "Gloom",
+      "nameZh": "阴沉黑化",
+      "accent": "#4F46E5",
+      "description": "额头暗沉竖线阴影 + 低头委屈波浪嘴",
+      "keywords": "黑化 阴沉 抑郁 阴影 低落 gloom dark shadow doro",
+      "params": {
+        "ParamEyeLOpen": 0.72,
+        "ParamEyeROpen": 0.72,
+        "ParamEyeBallY": -0.45,
+        "ParamBrowLY": -0.45,
+        "ParamBrowRY": -0.45,
+        "ParamBrowLAngle": 0.4,
+        "ParamBrowRAngle": 0.4,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": -0.75,
+        "ParamCheek": 0.08,
+        "ParamAngleY": -11
+      },
+      "partVisibility": {
+        "expr_gloom_sad": true,
+        "mouth_wavy_sad": true,
+        "mouth_closed": false
+      }
+    },
+    {
+      "id": "cool",
+      "name": "Cool Boss",
+      "nameZh": "墨镜大佬",
+      "accent": "#6366F1",
+      "description": "炫酷反光墨镜 + 自信坏笑 + 闪耀特效",
+      "keywords": "墨镜 大佬 酷 炫酷 装酷 cool shades sunglasses boss doro",
+      "params": {
+        "ParamEyeLOpen": 0.9,
+        "ParamEyeROpen": 0.9,
+        "ParamBrowLY": 0.35,
+        "ParamBrowRY": -0.15,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0.9,
+        "ParamMouthX": 0.45,
+        "ParamCheek": 0.25,
+        "ParamAngleX": 8,
+        "ParamAngleY": 5,
+        "ParamAngleZ": -6
+      },
+      "partVisibility": {
+        "expr_shades_smug": true,
+        "expr_sparkle_happy": true
+      }
+    }
+  ],
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "Doro",
+      "studioTitle": "Doro Studio",
+      "tagline": "3D 黏土质感 · 47 层全套表情精模",
+      "featureHint": "玫瑰发髻弹性晃动 · 18 套丰富表情（哭哭/吐舌/爱心/蚊香眼/墨镜等）",
+      "keywords": "doro 多洛 桃乐丝 粉毛 黏土 哭哭 表情包 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "Doro",
+      "studioTitle": "Doro Studio",
+      "tagline": "3D 黏土質感 · 47 層全套表情精模",
+      "featureHint": "玫瑰髮髻彈性晃動 · 18 套豐富表情（哭哭/吐舌/愛心/蚊香眼/墨鏡等）",
+      "keywords": "doro 多洛 桃樂絲 粉毛 黏土 哭哭 表情包 換角色 switch character"
+    },
+    "en": {
+      "name": "Doro",
+      "studioTitle": "Doro Studio",
+      "tagline": "3D Vinyl Chibi · 47 Parts · 18 Expressions",
+      "featureHint": "Bouncy rose bun + 18 expressive presets (Crying, Blep, Love, Angry, Sweat, Dizzy, Blank, Gloom, Cool Shades)",
+      "keywords": "doro dorothy pink chibi vinyl meme crying blep shades switch character"
+    },
+    "ja": {
+      "name": "Doro",
+      "studioTitle": "Doro Studio",
+      "tagline": "3D フィギュア風 · 47パーツ · 18表情",
+      "featureHint": "バラお団子が弾み、泣き顔・あっかんべー・ハート目・うずまき目・サングラスなど18表情に対応",
+      "keywords": "doro ドロ ドロシー ピンク フィギュア 表情 キャラ切替"
+    },
+    "ko": {
+      "name": "Doro",
+      "studioTitle": "Doro Studio",
+      "tagline": "3D 피규어풍 · 47파츠 · 18가지 표정",
+      "featureHint": "장미 번 흔들림과 울먹·메롱·하트눈·빙글눈·선글라스 등 18종 표정 지원",
+      "keywords": "doro 도로 도로롱 핑크 피규어 표정 캐릭터 전환"
+    }
+  }
+}

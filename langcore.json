@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "Doro · 3D 黏土精模角色包",
+    "en": "Doro · 3D Vinyl Live2D Character Pack"
+  },
+  "description": "47-layer 3D vinyl chibi Doro with true spherical 9-axis head turn, seamless shoulders, bouncy rose bun, and 18 expressive presets (non-commercial fan-art).",
+  "author": "Ronronner202",
+  "license": "CC-BY-NC-ND-4.0",
+  "characters": [
+    {
+      "id": "doro",
+      "pack": "characters/doro/pack.json"
+    }
+  ]
+}
