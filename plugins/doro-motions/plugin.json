@@ -1,0 +1,1409 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "Doro 招牌动作与主题包",
+    "zh-TW": "Doro 招牌動作與主題包",
+    "en": "Doro Signature Motions & Themes",
+    "ja": "Doro シグネチャーモーション＆テーマ",
+    "ko": "Doro 시그니처 모션 & 테마"
+  },
+  "description": "10 playful Doro motion clips (happy dance, wave, peek stare, nod, shake, excited hop, shy fidget, pout tantrum, sleepy doze, 3D 9-axis orbit) plus 3 pastel stage themes.",
+  "motions": [
+    {
+      "id": "doro_happy_dance",
+      "icon": "💃",
+      "loop": true,
+      "label": {
+        "zh-CN": "Doro 快乐摇摆",
+        "zh-TW": "Doro 快樂搖擺",
+        "en": "Doro Happy Dance",
+        "ja": "Doro ハッピーダンス",
+        "ko": "Doro 해피 댄스"
+      },
+      "keyframes": [
+        {
+          "t": 0.0,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 2,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosX": 0,
+            "ParamBodyPosY": -0.06,
+            "ParamArmL": 0.25,
+            "ParamArmR": 0.25,
+            "ParamEyeLOpen": 1.05,
+            "ParamEyeROpen": 1.05,
+            "ParamEyeLSmile": 0.55,
+            "ParamEyeRSmile": 0.55,
+            "ParamEyeStarry": 0.85,
+            "ParamBrowLY": 0.45,
+            "ParamBrowRY": 0.45,
+            "ParamMouthOpenY": 0.45,
+            "ParamMouthForm": 0.95,
+            "ParamCheek": 0.72
+          }
+        },
+        {
+          "t": 0.35,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleX": -15,
+            "ParamAngleY": 9,
+            "ParamAngleZ": -14,
+            "ParamBodyAngleX": -7,
+            "ParamBodyAngleZ": -9,
+            "ParamBodyPosX": -0.22,
+            "ParamBodyPosY": 0.22,
+            "ParamArmL": 0.95,
+            "ParamArmR": -0.45,
+            "ParamMouthOpenY": 0.72
+          }
+        },
+        {
+          "t": 0.65,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": -4,
+            "ParamAngleZ": 2,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosX": 0,
+            "ParamBodyPosY": -0.14,
+            "ParamArmL": 0.15,
+            "ParamArmR": 0.15,
+            "ParamMouthOpenY": 0.35
+          }
+        },
+        {
+          "t": 1.0,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleX": 15,
+            "ParamAngleY": 9,
+            "ParamAngleZ": 14,
+            "ParamBodyAngleX": 7,
+            "ParamBodyAngleZ": 9,
+            "ParamBodyPosX": 0.22,
+            "ParamBodyPosY": 0.22,
+            "ParamArmL": -0.45,
+            "ParamArmR": 0.95,
+            "ParamMouthOpenY": 0.75
+          }
+        },
+        {
+          "t": 1.35,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": -4,
+            "ParamAngleZ": -2,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosX": 0,
+            "ParamBodyPosY": -0.14,
+            "ParamArmL": 0.2,
+            "ParamArmR": 0.2,
+            "ParamMouthOpenY": 0.38
+          }
+        },
+        {
+          "t": 1.7,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleX": -12,
+            "ParamAngleY": 12,
+            "ParamAngleZ": -10,
+            "ParamBodyAngleX": -5,
+            "ParamBodyAngleZ": -6,
+            "ParamBodyPosX": -0.14,
+            "ParamBodyPosY": 0.3,
+            "ParamArmL": 1.0,
+            "ParamArmR": 1.0,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeLSmile": 1.0,
+            "ParamEyeRSmile": 1.0,
+            "ParamMouthOpenY": 0.85
+          }
+        },
+        {
+          "t": 2.05,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 10,
+            "ParamAngleY": 4,
+            "ParamAngleZ": 10,
+            "ParamBodyAngleX": 5,
+            "ParamBodyAngleZ": 6,
+            "ParamBodyPosX": 0.14,
+            "ParamBodyPosY": 0.06,
+            "ParamArmL": 0.65,
+            "ParamArmR": 0.65,
+            "ParamEyeLOpen": 1.05,
+            "ParamEyeROpen": 1.05,
+            "ParamEyeLSmile": 0.55,
+            "ParamEyeRSmile": 0.55,
+            "ParamMouthOpenY": 0.5
+          }
+        },
+        {
+          "t": 2.4,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 2,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosX": 0,
+            "ParamBodyPosY": -0.06,
+            "ParamArmL": 0.25,
+            "ParamArmR": 0.25,
+            "ParamEyeLOpen": 1.05,
+            "ParamEyeROpen": 1.05,
+            "ParamEyeLSmile": 0.55,
+            "ParamEyeRSmile": 0.55,
+            "ParamEyeStarry": 0.85,
+            "ParamBrowLY": 0.45,
+            "ParamBrowRY": 0.45,
+            "ParamMouthOpenY": 0.45,
+            "ParamMouthForm": 0.95,
+            "ParamCheek": 0.72
+          }
+        }
+      ]
+    },
+    {
+      "id": "doro_wave_hi",
+      "icon": "👋",
+      "loop": false,
+      "label": {
+        "zh-CN": "挥手打招呼",
+        "zh-TW": "揮手打招呼",
+        "en": "Wave Hello",
+        "ja": "手を振る",
+        "ko": "손 흔들며 인사"
+      },
+      "keyframes": [
+        {
+          "t": 0.0,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosY": 0,
+            "ParamBodyPosZ": 0,
+            "ParamArmL": 0,
+            "ParamArmR": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0.35,
+            "ParamCheek": 0.35
+          }
+        },
+        {
+          "t": 0.35,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleX": 12,
+            "ParamAngleY": 6,
+            "ParamAngleZ": -12,
+            "ParamBodyAngleZ": -7,
+            "ParamBodyPosY": 0.14,
+            "ParamBodyPosZ": 0.24,
+            "ParamArmL": 1.0,
+            "ParamArmR": -0.35,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 1.08,
+            "ParamEyeLSmile": 1.0,
+            "ParamEyeRSmile": 0.45,
+            "ParamBrowLY": 0.45,
+            "ParamBrowRY": 0.55,
+            "ParamMouthOpenY": 0.62,
+            "ParamMouthForm": 0.95,
+            "ParamCheek": 0.75
+          }
+        },
+        {
+          "t": 0.65,
+          "ease": "easeInOut",
+          "params": {
+            "ParamArmL": 0.1,
+            "ParamAngleZ": -8,
+            "ParamBodyPosY": 0.06
+          }
+        },
+        {
+          "t": 0.95,
+          "ease": "easeInOut",
+          "params": {
+            "ParamArmL": 1.0,
+            "ParamAngleZ": -14,
+            "ParamBodyPosY": 0.16
+          }
+        },
+        {
+          "t": 1.25,
+          "ease": "easeInOut",
+          "params": {
+            "ParamArmL": 0.1,
+            "ParamAngleZ": -8,
+            "ParamBodyPosY": 0.06
+          }
+        },
+        {
+          "t": 1.55,
+          "ease": "easeInOut",
+          "params": {
+            "ParamArmL": 1.0,
+            "ParamAngleZ": -13,
+            "ParamBodyPosY": 0.16,
+            "ParamEyeLOpen": 1.08,
+            "ParamEyeLSmile": 0.5,
+            "ParamMouthOpenY": 0.72
+          }
+        },
+        {
+          "t": 1.9,
+          "ease": "easeInOut",
+          "params": {
+            "ParamArmL": 0.25,
+            "ParamAngleX": 6,
+            "ParamAngleY": 4,
+            "ParamAngleZ": -5,
+            "ParamBodyAngleZ": -3,
+            "ParamBodyPosY": 0.04,
+            "ParamBodyPosZ": 0.12,
+            "ParamMouthOpenY": 0.2
+          }
+        },
+        {
+          "t": 2.4,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosY": 0,
+            "ParamBodyPosZ": 0,
+            "ParamArmL": 0,
+            "ParamArmR": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0.2,
+            "ParamEyeRSmile": 0.2,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0.45,
+            "ParamCheek": 0.32
+          }
+        }
+      ]
+    },
+    {
+      "id": "doro_peek_stare",
+      "icon": "👀",
+      "loop": false,
+      "label": {
+        "zh-CN": "凑近贴贴盯",
+        "zh-TW": "湊近貼貼盯",
+        "en": "Peek & Stare",
+        "ja": "じーっと覗き込み",
+        "ko": "가까이 다가와 빤히 보기"
+      },
+      "keyframes": [
+        {
+          "t": 0.0,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleY": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosY": 0,
+            "ParamBodyPosZ": 0,
+            "ParamArmL": 0,
+            "ParamArmR": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0.4,
+            "ParamCheek": 0.35
+          }
+        },
+        {
+          "t": 0.55,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleX": -8,
+            "ParamAngleY": -6,
+            "ParamAngleZ": -14,
+            "ParamBodyAngleY": -6,
+            "ParamBodyAngleZ": -5,
+            "ParamBodyPosY": -0.08,
+            "ParamBodyPosZ": 0.62,
+            "ParamArmL": -0.65,
+            "ParamArmR": -0.65,
+            "ParamEyeLOpen": 1.18,
+            "ParamEyeROpen": 1.18,
+            "ParamEyeBallX": 0.22,
+            "ParamEyeBallY": 0.15,
+            "ParamBrowLY": 0.45,
+            "ParamBrowRY": 0.45,
+            "ParamMouthForm": 0.65,
+            "ParamCheek": 0.6
+          }
+        },
+        {
+          "t": 1.35,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": -10,
+            "ParamAngleY": -5,
+            "ParamAngleZ": -16,
+            "ParamBodyPosZ": 0.68,
+            "ParamEyeBallX": 0.26,
+            "ParamEyeBallY": 0.12
+          }
+        },
+        {
+          "t": 1.95,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 12,
+            "ParamAngleY": -4,
+            "ParamAngleZ": 16,
+            "ParamBodyAngleZ": 5,
+            "ParamBodyPosZ": 0.66,
+            "ParamEyeBallX": -0.25,
+            "ParamEyeBallY": 0.14
+          }
+        },
+        {
+          "t": 2.65,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 10,
+            "ParamAngleY": -4,
+            "ParamAngleZ": 15,
+            "ParamBodyPosZ": 0.62,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 0.0
+          }
+        },
+        {
+          "t": 2.82,
+          "ease": "easeOut",
+          "params": {
+            "ParamEyeLOpen": 1.15,
+            "ParamEyeROpen": 1.15
+          }
+        },
+        {
+          "t": 3.4,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleY": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosY": 0,
+            "ParamBodyPosZ": 0,
+            "ParamArmL": 0,
+            "ParamArmR": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamMouthForm": 0.35,
+            "ParamCheek": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "id": "doro_nod_agree",
+      "icon": "👍",
+      "loop": false,
+      "label": {
+        "zh-CN": "疯狂点头赞同",
+        "zh-TW": "瘋狂點頭贊同",
+        "en": "Enthusiastic Nod",
+        "ja": "全力うなずき",
+        "ko": "격하게 끄덕끄덕"
+      },
+      "keyframes": [
+        {
+          "t": 0.0,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleY": 0,
+            "ParamBodyAngleY": 0,
+            "ParamBodyPosY": 0,
+            "ParamArmL": 0,
+            "ParamArmR": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0.2,
+            "ParamEyeRSmile": 0.2,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0.65,
+            "ParamCheek": 0.5
+          }
+        },
+        {
+          "t": 0.22,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleY": 14,
+            "ParamBodyAngleY": 5,
+            "ParamBodyPosY": 0.16,
+            "ParamArmL": 0.78,
+            "ParamArmR": 0.78,
+            "ParamEyeLSmile": 0.75,
+            "ParamEyeRSmile": 0.75,
+            "ParamMouthOpenY": 0.55,
+            "ParamMouthForm": 0.95
+          }
+        },
+        {
+          "t": 0.48,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleY": -20,
+            "ParamBodyAngleY": -7,
+            "ParamBodyPosY": -0.14,
+            "ParamArmL": 0.1,
+            "ParamArmR": 0.1,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeLSmile": 1.0,
+            "ParamEyeRSmile": 1.0,
+            "ParamMouthOpenY": 0.35
+          }
+        },
+        {
+          "t": 0.76,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleY": 12,
+            "ParamBodyAngleY": 5,
+            "ParamBodyPosY": 0.14,
+            "ParamArmL": 0.85,
+            "ParamArmR": 0.85,
+            "ParamEyeLOpen": 1.05,
+            "ParamEyeROpen": 1.05,
+            "ParamMouthOpenY": 0.62
+          }
+        },
+        {
+          "t": 1.04,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleY": -20,
+            "ParamBodyAngleY": -7,
+            "ParamBodyPosY": -0.14,
+            "ParamArmL": 0.1,
+            "ParamArmR": 0.1,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 0.0,
+            "ParamMouthOpenY": 0.3
+          }
+        },
+        {
+          "t": 1.32,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleY": 10,
+            "ParamBodyAngleY": 4,
+            "ParamBodyPosY": 0.12,
+            "ParamArmL": 0.75,
+            "ParamArmR": 0.75,
+            "ParamEyeLOpen": 1.05,
+            "ParamEyeROpen": 1.05,
+            "ParamMouthOpenY": 0.5
+          }
+        },
+        {
+          "t": 1.62,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleY": -16,
+            "ParamBodyAngleY": -5,
+            "ParamBodyPosY": -0.1,
+            "ParamArmL": 0.15,
+            "ParamArmR": 0.15,
+            "ParamMouthOpenY": 0.15
+          }
+        },
+        {
+          "t": 2.15,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleY": 0,
+            "ParamBodyAngleY": 0,
+            "ParamBodyPosY": 0,
+            "ParamArmL": 0,
+            "ParamArmR": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0.25,
+            "ParamEyeRSmile": 0.25,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0.5,
+            "ParamCheek": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "id": "doro_shake_no",
+      "icon": "🙅",
+      "loop": false,
+      "label": {
+        "zh-CN": "拼命摇头拒绝",
+        "zh-TW": "拼命搖頭拒絕",
+        "en": "Dramatic Head Shake",
+        "ja": "ぶんぶん首振り",
+        "ko": "도리도리 거절"
+      },
+      "keyframes": [
+        {
+          "t": 0.0,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamArmL": 0,
+            "ParamArmR": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBrowLAngle": 0,
+            "ParamBrowRAngle": 0,
+            "ParamMouthPucker": 0,
+            "ParamMouthForm": 0.25,
+            "ParamCheekPuff": 0,
+            "ParamCheek": 0.3
+          }
+        },
+        {
+          "t": 0.26,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleX": -25,
+            "ParamAngleY": -4,
+            "ParamAngleZ": -7,
+            "ParamBodyAngleX": -8,
+            "ParamBodyAngleZ": -5,
+            "ParamArmL": 0.72,
+            "ParamArmR": -0.6,
+            "ParamBrowLY": -0.45,
+            "ParamBrowRY": -0.45,
+            "ParamBrowLAngle": -0.75,
+            "ParamBrowRAngle": -0.75,
+            "ParamMouthPucker": 0.9,
+            "ParamMouthForm": -0.65,
+            "ParamCheekPuff": 0.9,
+            "ParamCheek": 0.72
+          }
+        },
+        {
+          "t": 0.62,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 25,
+            "ParamAngleZ": 7,
+            "ParamBodyAngleX": 8,
+            "ParamBodyAngleZ": 5,
+            "ParamArmL": -0.6,
+            "ParamArmR": 0.72
+          }
+        },
+        {
+          "t": 0.98,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": -22,
+            "ParamAngleZ": -6,
+            "ParamBodyAngleX": -6,
+            "ParamBodyAngleZ": -4,
+            "ParamArmL": 0.65,
+            "ParamArmR": -0.55
+          }
+        },
+        {
+          "t": 1.34,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 20,
+            "ParamAngleZ": 6,
+            "ParamBodyAngleX": 6,
+            "ParamBodyAngleZ": 4,
+            "ParamArmL": -0.55,
+            "ParamArmR": 0.65
+          }
+        },
+        {
+          "t": 1.7,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": -10,
+            "ParamAngleZ": -3,
+            "ParamBodyAngleX": -2,
+            "ParamBodyAngleZ": -2,
+            "ParamArmL": 0.15,
+            "ParamArmR": 0.15
+          }
+        },
+        {
+          "t": 2.2,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamArmL": 0,
+            "ParamArmR": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBrowLAngle": 0,
+            "ParamBrowRAngle": 0,
+            "ParamMouthPucker": 0,
+            "ParamMouthForm": 0.25,
+            "ParamCheekPuff": 0,
+            "ParamCheek": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "id": "doro_excited_hop",
+      "icon": "🎉",
+      "loop": true,
+      "label": {
+        "zh-CN": "原地蹦跶欢呼",
+        "zh-TW": "原地蹦躂歡呼",
+        "en": "Excited Hop Cheer",
+        "ja": "ぴょんぴょん歓喜",
+        "ko": "폴짝폴짝 신남"
+      },
+      "keyframes": [
+        {
+          "t": 0.0,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": -6,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosY": -0.22,
+            "ParamArmL": -0.55,
+            "ParamArmR": -0.55,
+            "ParamEyeLOpen": 1.12,
+            "ParamEyeROpen": 1.12,
+            "ParamEyeLSmile": 0.45,
+            "ParamEyeRSmile": 0.45,
+            "ParamEyeStarry": 1.0,
+            "ParamBrowLY": 0.68,
+            "ParamBrowRY": 0.68,
+            "ParamMouthOpenY": 0.45,
+            "ParamMouthForm": 1.0,
+            "ParamCheek": 0.85
+          }
+        },
+        {
+          "t": 0.35,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleX": -8,
+            "ParamAngleY": 16,
+            "ParamAngleZ": -8,
+            "ParamBodyAngleZ": -6,
+            "ParamBodyPosY": 0.46,
+            "ParamArmL": 1.0,
+            "ParamArmR": 1.0,
+            "ParamMouthOpenY": 0.92
+          }
+        },
+        {
+          "t": 0.72,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": -8,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosY": -0.24,
+            "ParamArmL": -0.5,
+            "ParamArmR": -0.5,
+            "ParamMouthOpenY": 0.4
+          }
+        },
+        {
+          "t": 1.08,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleX": 8,
+            "ParamAngleY": 16,
+            "ParamAngleZ": 8,
+            "ParamBodyAngleZ": 6,
+            "ParamBodyPosY": 0.46,
+            "ParamArmL": 1.0,
+            "ParamArmR": 1.0,
+            "ParamMouthOpenY": 0.95
+          }
+        },
+        {
+          "t": 1.45,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": -6,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosY": -0.22,
+            "ParamArmL": -0.55,
+            "ParamArmR": -0.55,
+            "ParamEyeLOpen": 1.12,
+            "ParamEyeROpen": 1.12,
+            "ParamEyeLSmile": 0.45,
+            "ParamEyeRSmile": 0.45,
+            "ParamEyeStarry": 1.0,
+            "ParamBrowLY": 0.68,
+            "ParamBrowRY": 0.68,
+            "ParamMouthOpenY": 0.45,
+            "ParamMouthForm": 1.0,
+            "ParamCheek": 0.85
+          }
+        }
+      ]
+    },
+    {
+      "id": "doro_shy_fidget",
+      "icon": "😳",
+      "loop": true,
+      "label": {
+        "zh-CN": "害羞扭捏贴贴",
+        "zh-TW": "害羞扭捏貼貼",
+        "en": "Shy Fidget",
+        "ja": "もじもじ照れ",
+        "ko": "부끄러워 꼼지락"
+      },
+      "keyframes": [
+        {
+          "t": 0.0,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": -10,
+            "ParamAngleY": -8,
+            "ParamAngleZ": 10,
+            "ParamBodyAngleX": -5,
+            "ParamBodyAngleZ": 6,
+            "ParamBodyPosX": -0.06,
+            "ParamArmL": -0.92,
+            "ParamArmR": -0.92,
+            "ParamEyeLOpen": 0.84,
+            "ParamEyeROpen": 0.84,
+            "ParamEyeLSmile": 0.35,
+            "ParamEyeRSmile": 0.35,
+            "ParamEyeBallX": 0.62,
+            "ParamEyeBallY": -0.28,
+            "ParamBrowLY": 0.25,
+            "ParamBrowRY": 0.25,
+            "ParamBrowLAngle": 0.55,
+            "ParamBrowRAngle": 0.55,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0.45,
+            "ParamCheek": 1.0,
+            "ParamBreath": 0.2
+          }
+        },
+        {
+          "t": 0.8,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": -11,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosX": 0,
+            "ParamArmL": -0.72,
+            "ParamArmR": -0.72,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": -0.35,
+            "ParamBreath": 0.85
+          }
+        },
+        {
+          "t": 1.6,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 10,
+            "ParamAngleY": -8,
+            "ParamAngleZ": -10,
+            "ParamBodyAngleX": 5,
+            "ParamBodyAngleZ": -6,
+            "ParamBodyPosX": 0.06,
+            "ParamArmL": -0.92,
+            "ParamArmR": -0.92,
+            "ParamEyeBallX": -0.62,
+            "ParamEyeBallY": -0.28,
+            "ParamBreath": 0.25
+          }
+        },
+        {
+          "t": 2.4,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": -11,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosX": 0,
+            "ParamArmL": -0.72,
+            "ParamArmR": -0.72,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": -0.35,
+            "ParamBreath": 0.85
+          }
+        },
+        {
+          "t": 2.6,
+          "ease": "easeOut",
+          "params": {
+            "ParamEyeLOpen": 0.84,
+            "ParamEyeROpen": 0.84
+          }
+        },
+        {
+          "t": 3.2,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": -10,
+            "ParamAngleY": -8,
+            "ParamAngleZ": 10,
+            "ParamBodyAngleX": -5,
+            "ParamBodyAngleZ": 6,
+            "ParamBodyPosX": -0.06,
+            "ParamArmL": -0.92,
+            "ParamArmR": -0.92,
+            "ParamEyeLOpen": 0.84,
+            "ParamEyeROpen": 0.84,
+            "ParamEyeBallX": 0.62,
+            "ParamEyeBallY": -0.28,
+            "ParamCheek": 1.0,
+            "ParamBreath": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "doro_pout_tantrum",
+      "icon": "💢",
+      "loop": false,
+      "label": {
+        "zh-CN": "气鼓鼓跺脚",
+        "zh-TW": "氣鼓鼓跺腳",
+        "en": "Pouty Tantrum",
+        "ja": "ぷんぷん地団駄",
+        "ko": "삐져서 쿵쿵"
+      },
+      "keyframes": [
+        {
+          "t": 0.0,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosY": 0,
+            "ParamArmL": 0,
+            "ParamArmR": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBrowLAngle": 0,
+            "ParamBrowRAngle": 0,
+            "ParamMouthPucker": 0,
+            "ParamMouthForm": 0.25,
+            "ParamCheekPuff": 0,
+            "ParamCheek": 0.25
+          }
+        },
+        {
+          "t": 0.28,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleX": -6,
+            "ParamAngleY": -6,
+            "ParamAngleZ": -6,
+            "ParamBodyAngleZ": -5,
+            "ParamBodyPosY": 0.16,
+            "ParamArmL": 0.95,
+            "ParamArmR": -0.75,
+            "ParamBrowLY": -0.68,
+            "ParamBrowRY": -0.68,
+            "ParamBrowLAngle": -0.95,
+            "ParamBrowRAngle": -0.95,
+            "ParamMouthOpenY": 0.18,
+            "ParamMouthPucker": 0.95,
+            "ParamMouthForm": -0.8,
+            "ParamCheekPuff": 1.0,
+            "ParamCheek": 0.85
+          }
+        },
+        {
+          "t": 0.55,
+          "ease": "easeIn",
+          "params": {
+            "ParamBodyPosY": -0.2,
+            "ParamArmL": -0.75,
+            "ParamArmR": 0.95,
+            "ParamAngleZ": 6,
+            "ParamBodyAngleZ": 5
+          }
+        },
+        {
+          "t": 0.82,
+          "ease": "easeOut",
+          "params": {
+            "ParamBodyPosY": 0.18,
+            "ParamArmL": 0.95,
+            "ParamArmR": -0.75,
+            "ParamAngleZ": -7,
+            "ParamBodyAngleZ": -6
+          }
+        },
+        {
+          "t": 1.1,
+          "ease": "easeIn",
+          "params": {
+            "ParamBodyPosY": -0.2,
+            "ParamArmL": -0.75,
+            "ParamArmR": 0.95,
+            "ParamAngleZ": 7,
+            "ParamBodyAngleZ": 6
+          }
+        },
+        {
+          "t": 1.48,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleX": -24,
+            "ParamAngleY": 8,
+            "ParamAngleZ": -8,
+            "ParamBodyAngleX": -10,
+            "ParamBodyAngleZ": -4,
+            "ParamBodyPosY": 0.0,
+            "ParamArmL": -0.85,
+            "ParamArmR": -0.85,
+            "ParamEyeBallX": 0.75,
+            "ParamMouthOpenY": 0.0
+          }
+        },
+        {
+          "t": 2.35,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": -22,
+            "ParamAngleY": 6,
+            "ParamEyeBallX": 0.7
+          }
+        },
+        {
+          "t": 2.95,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosY": 0,
+            "ParamArmL": 0,
+            "ParamArmR": 0,
+            "ParamEyeBallX": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBrowLAngle": 0,
+            "ParamBrowRAngle": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthPucker": 0,
+            "ParamMouthForm": 0.25,
+            "ParamCheekPuff": 0,
+            "ParamCheek": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "id": "doro_sleepy_doze",
+      "icon": "💤",
+      "loop": true,
+      "label": {
+        "zh-CN": "犯困打瞌睡",
+        "zh-TW": "犯睏打瞌睡",
+        "en": "Sleepy Doze",
+        "ja": "うとうと居眠り",
+        "ko": "꾸벅꾸벅 졸기"
+      },
+      "keyframes": [
+        {
+          "t": 0.0,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": -4,
+            "ParamAngleZ": 2,
+            "ParamBodyAngleY": -2,
+            "ParamBodyAngleZ": 1,
+            "ParamBodyPosY": 0,
+            "ParamArmL": -0.3,
+            "ParamArmR": -0.3,
+            "ParamEyeLOpen": 0.65,
+            "ParamEyeROpen": 0.65,
+            "ParamEyeBallY": -0.3,
+            "ParamBrowLY": -0.15,
+            "ParamBrowRY": -0.15,
+            "ParamMouthOpenY": 0.05,
+            "ParamMouthForm": -0.1,
+            "ParamBreath": 0.2
+          }
+        },
+        {
+          "t": 1.35,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 5,
+            "ParamAngleY": -16,
+            "ParamAngleZ": 11,
+            "ParamBodyAngleY": -6,
+            "ParamBodyAngleZ": 5,
+            "ParamBodyPosY": -0.08,
+            "ParamEyeLOpen": 0.2,
+            "ParamEyeROpen": 0.2,
+            "ParamBreath": 0.95
+          }
+        },
+        {
+          "t": 2.45,
+          "ease": "easeIn",
+          "params": {
+            "ParamAngleX": 8,
+            "ParamAngleY": -24,
+            "ParamAngleZ": 16,
+            "ParamBodyAngleY": -9,
+            "ParamBodyAngleZ": 8,
+            "ParamBodyPosY": -0.16,
+            "ParamEyeLOpen": 0.04,
+            "ParamEyeROpen": 0.04,
+            "ParamMouthOpenY": 0.22,
+            "ParamBreath": 0.15
+          }
+        },
+        {
+          "t": 2.75,
+          "ease": "easeOut",
+          "params": {
+            "ParamAngleX": -4,
+            "ParamAngleY": 12,
+            "ParamAngleZ": -5,
+            "ParamBodyAngleY": 4,
+            "ParamBodyAngleZ": -3,
+            "ParamBodyPosY": 0.16,
+            "ParamArmL": 0.72,
+            "ParamArmR": 0.72,
+            "ParamEyeLOpen": 1.2,
+            "ParamEyeROpen": 1.2,
+            "ParamEyeBallY": 0.15,
+            "ParamBrowLY": 0.65,
+            "ParamBrowRY": 0.65,
+            "ParamMouthOpenY": 0.35,
+            "ParamBreath": 0.9
+          }
+        },
+        {
+          "t": 3.4,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleY": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosY": 0,
+            "ParamArmL": -0.1,
+            "ParamArmR": -0.1,
+            "ParamEyeLOpen": 0.85,
+            "ParamEyeROpen": 0.85,
+            "ParamEyeBallY": -0.1,
+            "ParamBrowLY": 0.0,
+            "ParamBrowRY": 0.0,
+            "ParamMouthOpenY": 0.0,
+            "ParamBreath": 0.5
+          }
+        },
+        {
+          "t": 4.2,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": -4,
+            "ParamAngleZ": 2,
+            "ParamBodyAngleY": -2,
+            "ParamBodyAngleZ": 1,
+            "ParamBodyPosY": 0,
+            "ParamArmL": -0.3,
+            "ParamArmR": -0.3,
+            "ParamEyeLOpen": 0.65,
+            "ParamEyeROpen": 0.65,
+            "ParamEyeBallY": -0.3,
+            "ParamBrowLY": -0.15,
+            "ParamBrowRY": -0.15,
+            "ParamMouthOpenY": 0.05,
+            "ParamMouthForm": -0.1,
+            "ParamBreath": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "doro_3d_showcase",
+      "icon": "🌀",
+      "loop": true,
+      "label": {
+        "zh-CN": "3D 九轴全景展示",
+        "zh-TW": "3D 九軸全景展示",
+        "en": "3D 9-Axis Orbit",
+        "ja": "3D 9軸フル回転",
+        "ko": "3D 9축 파노라마"
+      },
+      "keyframes": [
+        {
+          "t": 0.0,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamArmL": 0.15,
+            "ParamArmR": 0.15,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamMouthForm": 0.5,
+            "ParamBreath": 0.3
+          }
+        },
+        {
+          "t": 0.65,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": -28,
+            "ParamAngleY": 8,
+            "ParamAngleZ": -7,
+            "ParamBodyAngleX": -8,
+            "ParamBodyAngleZ": -4,
+            "ParamArmL": 0.45,
+            "ParamArmR": -0.25,
+            "ParamEyeBallX": -0.55,
+            "ParamEyeBallY": 0.15,
+            "ParamBreath": 0.75
+          }
+        },
+        {
+          "t": 1.35,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": -22,
+            "ParamAngleY": 24,
+            "ParamAngleZ": -5,
+            "ParamBodyAngleX": -5,
+            "ParamBodyAngleZ": -3,
+            "ParamArmL": 0.65,
+            "ParamArmR": 0.2,
+            "ParamEyeBallX": -0.35,
+            "ParamEyeBallY": 0.45,
+            "ParamBreath": 0.9
+          }
+        },
+        {
+          "t": 2.0,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 26,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamArmL": 0.55,
+            "ParamArmR": 0.55,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.5,
+            "ParamBreath": 0.6
+          }
+        },
+        {
+          "t": 2.65,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 24,
+            "ParamAngleY": 20,
+            "ParamAngleZ": 6,
+            "ParamBodyAngleX": 6,
+            "ParamBodyAngleZ": 4,
+            "ParamArmL": 0.2,
+            "ParamArmR": 0.65,
+            "ParamEyeBallX": 0.45,
+            "ParamEyeBallY": 0.35,
+            "ParamBreath": 0.25
+          }
+        },
+        {
+          "t": 3.35,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 28,
+            "ParamAngleY": -8,
+            "ParamAngleZ": 7,
+            "ParamBodyAngleX": 8,
+            "ParamBodyAngleZ": 4,
+            "ParamArmL": -0.25,
+            "ParamArmR": 0.45,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeBallX": 0.55,
+            "ParamEyeBallY": -0.2,
+            "ParamBreath": 0.6
+          }
+        },
+        {
+          "t": 3.55,
+          "ease": "easeOut",
+          "params": {
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0
+          }
+        },
+        {
+          "t": 4.15,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": -24,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamArmL": -0.35,
+            "ParamArmR": -0.35,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": -0.45,
+            "ParamBreath": 0.85
+          }
+        },
+        {
+          "t": 4.7,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": -20,
+            "ParamAngleY": -14,
+            "ParamAngleZ": -5,
+            "ParamBodyAngleX": -5,
+            "ParamBodyAngleZ": -3,
+            "ParamArmL": 0.15,
+            "ParamArmR": -0.15,
+            "ParamEyeBallX": -0.4,
+            "ParamEyeBallY": -0.25,
+            "ParamBreath": 0.55
+          }
+        },
+        {
+          "t": 5.2,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamArmL": 0.15,
+            "ParamArmR": 0.15,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamMouthForm": 0.5,
+            "ParamBreath": 0.3
+          }
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "id": "doro_sakura_cream",
+      "label": {
+        "zh-CN": "樱花奶霜",
+        "zh-TW": "櫻花奶霜",
+        "en": "Sakura Cream",
+        "ja": "さくらクリーム",
+        "ko": "사쿠라 크림"
+      },
+      "backgroundCss": "linear-gradient(155deg, #fff5f9 0%, #fde4f0 48%, #efe7ff 100%)",
+      "accent": "#F28CB1"
+    },
+    {
+      "id": "doro_lavender_dream",
+      "label": {
+        "zh-CN": "丁香梦境",
+        "zh-TW": "丁香夢境",
+        "en": "Lavender Dream",
+        "ja": "ラベンダードリーム",
+        "ko": "라벤더 드림"
+      },
+      "backgroundCss": "linear-gradient(145deg, #f5f0ff 0%, #e5dcff 52%, #ffdff0 100%)",
+      "accent": "#A78BFA"
+    },
+    {
+      "id": "doro_tangerine_glow",
+      "label": {
+        "zh-CN": "橘子晚霞",
+        "zh-TW": "橘子晚霞",
+        "en": "Tangerine Glow",
+        "ja": "みかん夕焼け",
+        "ko": "귤빛 노을"
+      },
+      "backgroundCss": "linear-gradient(160deg, #fff7ed 0%, #ffedd5 50%, #fce7f3 100%)",
+      "accent": "#FB923C"
+    }
+  ]
+}

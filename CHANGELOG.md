@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-23
+
+### Added
+- Added zero-code declarative plugin `plugins/doro-motions/plugin.json` registered in `langcore.json` (loads automatically with `?pkg=Ronronner202/doro-live2d-pkg`, no sandbox permission prompt required).
+- **10 signature Doro motion clips** with 5-language labels (`zh-CN`, `zh-TW`, `en`, `ja`, `ko`):
+  - Loopable motions: `doro_happy_dance` (Doro Happy Dance), `doro_excited_hop` (Excited Hop Cheer), `doro_shy_fidget` (Shy Fidget), `doro_sleepy_doze` (Sleepy Doze), `doro_3d_showcase` (3D 9-Axis Orbit).
+  - One-shot interactive motions: `doro_wave_hi` (Wave Hello), `doro_peek_stare` (Peek & Stare), `doro_nod_agree` (Enthusiastic Nod), `doro_shake_no` (Dramatic Head Shake), `doro_pout_tantrum` (Pouty Tantrum).
+- **3 pastel Doro stage themes**: `doro_sakura_cream` (Sakura Cream), `doro_lavender_dream` (Lavender Dream), and `doro_tangerine_glow` (Tangerine Glow).
+- Bumped `characters/doro/rig.json` version to `1.1.0`.
+
 ## [1.0.0] - 2026-12-23
 
 ### Added
