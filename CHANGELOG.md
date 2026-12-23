@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.1] - 2026-12-24
+
+### Changed
+- Removed both hand-held orange bag props (`prop_orange_bag_R` and `prop_orange_bag_L`) based on visual feedback so Doro's marshmallow arms move completely freely and naturally during all motions.
+- Retained the toggleable `prop_head_orange` (`🍊 头顶小橘子`, 3D 9-axis head-tracked) prop, full AIUEO mouth compatibility fix, all 18 expressions, 14 declarative motions, and 3 pastel stage themes (48 layers total).
+
 ## [1.2.0] - 2026-12-23
 
 ### Added

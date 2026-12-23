@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "Doro",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "headPivot": [
     600,
     622
@@ -76,75 +76,11 @@
       "opacity": 1
     },
     {
-      "id": "prop_orange_bag_R",
-      "name": "Right Orange Bag",
-      "nameZh": "右手橘子袋",
-      "group": "accessory",
-      "zIndex": 2,
-      "pivot": [
-        344,
-        806
-      ],
-      "meshCols": 8,
-      "meshRows": 10,
-      "src": "parts/prop_orange_bag_R.png",
-      "bounds": {
-        "x": 272,
-        "y": 797,
-        "w": 132,
-        "h": 202
-      },
-      "visible": false,
-      "opacity": 1,
-      "role": "prop_hand",
-      "side": "R",
-      "grip": {
-        "part": "arm_R",
-        "at": [
-          344,
-          806
-        ],
-        "mode": "pendulum"
-      }
-    },
-    {
-      "id": "prop_orange_bag_L",
-      "name": "Left Orange Bag",
-      "nameZh": "左手橘子袋",
-      "group": "accessory",
-      "zIndex": 3,
-      "pivot": [
-        856,
-        806
-      ],
-      "meshCols": 8,
-      "meshRows": 10,
-      "src": "parts/prop_orange_bag_L.png",
-      "bounds": {
-        "x": 796,
-        "y": 797,
-        "w": 132,
-        "h": 202
-      },
-      "visible": false,
-      "opacity": 1,
-      "role": "prop_hand",
-      "side": "L",
-      "grip": {
-        "part": "arm_L",
-        "at": [
-          856,
-          806
-        ],
-        "mode": "pendulum"
-      }
-    },
-    {
       "id": "arm_R",
       "name": "Right Arm",
       "nameZh": "右臂",
       "group": "body",
-      "zIndex": 4,
+      "zIndex": 2,
       "pivot": [
         452,
         696
@@ -166,7 +102,7 @@
       "name": "Left Arm",
       "nameZh": "左臂",
       "group": "body",
-      "zIndex": 5,
+      "zIndex": 3,
       "pivot": [
         747,
         696
@@ -188,7 +124,7 @@
       "name": "Neck Shadow",
       "nameZh": "下颌投影",
       "group": "body",
-      "zIndex": 6,
+      "zIndex": 4,
       "pivot": [
         600,
         650
@@ -211,7 +147,7 @@
       "name": "Rose Bun & Bow",
       "nameZh": "玫瑰发髻蝴蝶结",
       "group": "accessory",
-      "zIndex": 7,
+      "zIndex": 5,
       "pivot": [
         800,
         290
@@ -236,7 +172,7 @@
       "name": "Face Base",
       "nameZh": "脸部底图",
       "group": "head",
-      "zIndex": 8,
+      "zIndex": 6,
       "pivot": [
         600,
         622
@@ -258,7 +194,7 @@
       "name": "Cheek Blush",
       "nameZh": "红晕腮红",
       "group": "face",
-      "zIndex": 9,
+      "zIndex": 7,
       "pivot": [
         600,
         560
@@ -281,7 +217,7 @@
       "name": "Gloom Shadow",
       "nameZh": "黑化阴沉阴影",
       "group": "face",
-      "zIndex": 10,
+      "zIndex": 8,
       "pivot": [
         600,
         390
@@ -304,7 +240,7 @@
       "name": "Right Sclera",
       "nameZh": "右眼白",
       "group": "face",
-      "zIndex": 11,
+      "zIndex": 9,
       "pivot": [
         483,
         502
@@ -326,7 +262,7 @@
       "name": "Left Sclera",
       "nameZh": "左眼白",
       "group": "face",
-      "zIndex": 12,
+      "zIndex": 10,
       "pivot": [
         715,
         508
@@ -348,7 +284,7 @@
       "name": "Right Iris",
       "nameZh": "右虹膜",
       "group": "face",
-      "zIndex": 13,
+      "zIndex": 11,
       "pivot": [
         483,
         502
@@ -371,7 +307,7 @@
       "name": "Left Iris",
       "nameZh": "左虹膜",
       "group": "face",
-      "zIndex": 14,
+      "zIndex": 12,
       "pivot": [
         715,
         508
@@ -394,7 +330,7 @@
       "name": "Right Sub Highlight",
       "nameZh": "右眼次高光",
       "group": "face",
-      "zIndex": 15,
+      "zIndex": 13,
       "pivot": [
         483,
         502
@@ -417,7 +353,7 @@
       "name": "Left Sub Highlight",
       "nameZh": "左眼次高光",
       "group": "face",
-      "zIndex": 16,
+      "zIndex": 14,
       "pivot": [
         715,
         508
@@ -440,7 +376,7 @@
       "name": "Right Highlight",
       "nameZh": "右眼主高光",
       "group": "face",
-      "zIndex": 17,
+      "zIndex": 15,
       "pivot": [
         483,
         502
@@ -463,7 +399,7 @@
       "name": "Left Highlight",
       "nameZh": "左眼主高光",
       "group": "face",
-      "zIndex": 18,
+      "zIndex": 16,
       "pivot": [
         715,
         508
@@ -486,7 +422,7 @@
       "name": "Right Starry",
       "nameZh": "右星星眼",
       "group": "face",
-      "zIndex": 19,
+      "zIndex": 17,
       "pivot": [
         483,
         502
@@ -509,7 +445,7 @@
       "name": "Left Starry",
       "nameZh": "左星星眼",
       "group": "face",
-      "zIndex": 20,
+      "zIndex": 18,
       "pivot": [
         715,
         508
@@ -532,7 +468,7 @@
       "name": "Right Heart Eye",
       "nameZh": "右爱心眼",
       "group": "face",
-      "zIndex": 21,
+      "zIndex": 19,
       "pivot": [
         483,
         502
@@ -557,7 +493,7 @@
       "name": "Left Heart Eye",
       "nameZh": "左爱心眼",
       "group": "face",
-      "zIndex": 22,
+      "zIndex": 20,
       "pivot": [
         715,
         508
@@ -582,7 +518,7 @@
       "name": "Right Lower Lash",
       "nameZh": "右下睫毛",
       "group": "face",
-      "zIndex": 23,
+      "zIndex": 21,
       "pivot": [
         483,
         502
@@ -604,7 +540,7 @@
       "name": "Left Lower Lash",
       "nameZh": "左下睫毛",
       "group": "face",
-      "zIndex": 24,
+      "zIndex": 22,
       "pivot": [
         715,
         508
@@ -626,7 +562,7 @@
       "name": "Right Upper Lash",
       "nameZh": "右上睫毛",
       "group": "face",
-      "zIndex": 25,
+      "zIndex": 23,
       "pivot": [
         483,
         502
@@ -648,7 +584,7 @@
       "name": "Left Upper Lash",
       "nameZh": "左上睫毛",
       "group": "face",
-      "zIndex": 26,
+      "zIndex": 24,
       "pivot": [
         715,
         508
@@ -670,7 +606,7 @@
       "name": "Right Closed Eye",
       "nameZh": "右闭眼",
       "group": "face",
-      "zIndex": 27,
+      "zIndex": 25,
       "pivot": [
         483,
         502
@@ -692,7 +628,7 @@
       "name": "Left Closed Eye",
       "nameZh": "左闭眼",
       "group": "face",
-      "zIndex": 28,
+      "zIndex": 26,
       "pivot": [
         715,
         508
@@ -714,7 +650,7 @@
       "name": "Dizzy Spiral Eyes",
       "nameZh": "蚊香晕眼",
       "group": "face",
-      "zIndex": 29,
+      "zIndex": 27,
       "pivot": [
         599,
         505
@@ -737,7 +673,7 @@
       "name": "Blank Dot Eyes",
       "nameZh": "呆滞豆豆眼",
       "group": "face",
-      "zIndex": 30,
+      "zIndex": 28,
       "pivot": [
         599,
         505
@@ -760,7 +696,7 @@
       "name": "Crying Tears",
       "nameZh": "委屈大眼泪",
       "group": "face",
-      "zIndex": 31,
+      "zIndex": 29,
       "pivot": [
         599,
         540
@@ -783,7 +719,7 @@
       "name": "Mouth Cavity",
       "nameZh": "口腔内壁",
       "group": "face",
-      "zIndex": 32,
+      "zIndex": 30,
       "pivot": [
         599,
         576
@@ -805,7 +741,7 @@
       "name": "Tongue",
       "nameZh": "舌头",
       "group": "face",
-      "zIndex": 33,
+      "zIndex": 31,
       "pivot": [
         599,
         576
@@ -828,7 +764,7 @@
       "name": "Upper Teeth",
       "nameZh": "上排牙齿",
       "group": "face",
-      "zIndex": 34,
+      "zIndex": 32,
       "pivot": [
         599,
         576
@@ -851,7 +787,7 @@
       "name": "Open Lips",
       "nameZh": "张嘴唇线",
       "group": "face",
-      "zIndex": 35,
+      "zIndex": 33,
       "pivot": [
         599,
         576
@@ -873,7 +809,7 @@
       "name": "Pout Mouth",
       "nameZh": "嘟嘴口型",
       "group": "face",
-      "zIndex": 36,
+      "zIndex": 34,
       "pivot": [
         599,
         576
@@ -895,7 +831,7 @@
       "name": "Closed Mouth",
       "nameZh": "经典 ω 闭嘴",
       "group": "face",
-      "zIndex": 37,
+      "zIndex": 35,
       "pivot": [
         599,
         576
@@ -917,7 +853,7 @@
       "name": "Blep Tongue",
       "nameZh": "俏皮吐舌",
       "group": "face",
-      "zIndex": 38,
+      "zIndex": 36,
       "pivot": [
         599,
         576
@@ -940,7 +876,7 @@
       "name": "Wavy Sad Mouth",
       "nameZh": "委屈波浪嘴",
       "group": "face",
-      "zIndex": 39,
+      "zIndex": 37,
       "pivot": [
         599,
         576
@@ -963,7 +899,7 @@
       "name": "Right Brow",
       "nameZh": "右眉",
       "group": "face",
-      "zIndex": 40,
+      "zIndex": 38,
       "pivot": [
         483,
         450
@@ -985,7 +921,7 @@
       "name": "Left Brow",
       "nameZh": "左眉",
       "group": "face",
-      "zIndex": 41,
+      "zIndex": 39,
       "pivot": [
         723,
         452
@@ -1007,7 +943,7 @@
       "name": "Right Side Hair",
       "nameZh": "右鬓发",
       "group": "hair",
-      "zIndex": 42,
+      "zIndex": 40,
       "pivot": [
         538,
         210
@@ -1029,7 +965,7 @@
       "name": "Left Side Hair",
       "nameZh": "左鬓发",
       "group": "hair",
-      "zIndex": 43,
+      "zIndex": 41,
       "pivot": [
         663,
         210
@@ -1051,7 +987,7 @@
       "name": "Front Bangs",
       "nameZh": "前刘海",
       "group": "hair",
-      "zIndex": 44,
+      "zIndex": 42,
       "pivot": [
         600,
         220
@@ -1073,7 +1009,7 @@
       "name": "Cool Sunglasses",
       "nameZh": "大佬墨镜",
       "group": "accessory",
-      "zIndex": 45,
+      "zIndex": 43,
       "pivot": [
         599,
         502
@@ -1096,7 +1032,7 @@
       "name": "Anger Vein",
       "nameZh": "生气青筋",
       "group": "face",
-      "zIndex": 46,
+      "zIndex": 44,
       "pivot": [
         716,
         342
@@ -1119,7 +1055,7 @@
       "name": "Sweat Drop",
       "nameZh": "尴尬蓝汗滴",
       "group": "face",
-      "zIndex": 47,
+      "zIndex": 45,
       "pivot": [
         756,
         405
@@ -1142,7 +1078,7 @@
       "name": "Sparkle Aura",
       "nameZh": "闪耀星芒",
       "group": "face",
-      "zIndex": 48,
+      "zIndex": 46,
       "pivot": [
         600,
         460
@@ -1165,7 +1101,7 @@
       "name": "Head Tangerine",
       "nameZh": "头顶小橘子",
       "group": "accessory",
-      "zIndex": 49,
+      "zIndex": 47,
       "pivot": [
         600,
         160
