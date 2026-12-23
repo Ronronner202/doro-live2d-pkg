@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-12-23
+
+### Added
+- **3 toggleable 3D vinyl orange props** (`visible: false` by default, declared in `characters/doro/pack.json` `props[]` with 5-language labels):
+  - `prop_orange_bag_R` (`右手橘子袋`) & `prop_orange_bag_L` (`左手橘子袋`): clear frosted plastic bags filled with plump matte-vinyl 3D oranges tucked naturally beneath Doro's paws, driven by native **`grip` (`mode: "pendulum"`)** physics locked to `arm_R` / `arm_L` paw tips.
+  - `prop_head_orange` (`头顶小橘子`): glossy 3D tangerine with twin organic leaves perched on Doro's pink crown, tracked by a dedicated 10th 3D spherical deformer (`doro_head_orange_3d`).
+- **4 additional signature Doro motions** (14 motions total in `plugins/doro-motions/plugin.json`):
+  - `doro_spin_wiggle` (✨ 开心摇摆转圈 / Happy Wiggle Spin)
+  - `doro_blep_tease` (😛 卖萌吐舌摇 / Playful Blep Tease)
+  - `doro_cry_sob` (🥺 委屈抽泣晃 / Sobbing Wiggle)
+  - `doro_orange_cheer` (🍊 橘子丰收舞 / Orange Harvest Cheer)
+
+### Fixed
+- **Full AIUEO & speech lip-sync mouth compatibility across all 18 expressions**: reassigned `mouth_wavy_sad` from `role: "face_extra"` to `role: "mouth_closed"` so `委屈哭哭` (`crying`) and `阴沉黑化` (`gloom`) automatically fade out the wavy closed mouth whenever `A / I / U / E / O` vowels or live speech open the mouth (zero overlap/collision).
+- Upgraded `mouth_teeth.png` proportions inside `mouth_cavity` so the `I` (`い`) and `E` (`え`) vowel shapes read clearly with distinct upper anime teeth.
+
 ## [1.1.0] - 2026-12-23
 
 ### Added

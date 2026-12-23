@@ -78,6 +78,47 @@
       "highlightSubY": 5.5
     }
   },
+  "props": [
+    {
+      "id": "prop_orange_bag_R",
+      "icon": "🍊",
+      "attach": "hand_R",
+      "label": {
+        "zh-CN": "右手橘子袋",
+        "zh-TW": "右手橘子袋",
+        "en": "Right Orange Bag",
+        "ja": "右手のみかん袋",
+        "ko": "오른손 귤 봉지"
+      },
+      "keywords": "橘子 橘子袋 柑橘 提袋 右手 道具 orange tangerine bag hand right doro"
+    },
+    {
+      "id": "prop_orange_bag_L",
+      "icon": "🍊",
+      "attach": "hand_L",
+      "label": {
+        "zh-CN": "左手橘子袋",
+        "zh-TW": "左手橘子袋",
+        "en": "Left Orange Bag",
+        "ja": "左手のみかん袋",
+        "ko": "왼손 귤 봉지"
+      },
+      "keywords": "橘子 橘子袋 柑橘 提袋 左手 道具 orange tangerine bag hand left doro"
+    },
+    {
+      "id": "prop_head_orange",
+      "icon": "🍊",
+      "attach": "head",
+      "label": {
+        "zh-CN": "头顶小橘子",
+        "zh-TW": "頭頂小橘子",
+        "en": "Head Tangerine",
+        "ja": "頭のりみかん",
+        "ko": "머리 위 귤"
+      },
+      "keywords": "头顶 橘子 小橘子 柑橘 装饰 道具 head orange tangerine fruit hat doro"
+    }
+  ],
   "expressions": [
     {
       "id": "crying",

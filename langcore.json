@@ -4,7 +4,7 @@
     "zh-CN": "Doro · 3D 黏土精模角色包",
     "en": "Doro · 3D Vinyl Live2D Character Pack"
   },
-  "description": "47-layer 3D vinyl chibi Doro with true spherical 9-axis head turn, seamless shoulders, bouncy rose bun, 18 expressive presets, and 10 signature declarative motions (non-commercial fan-art).",
+  "description": "50-layer 3D vinyl chibi Doro with true spherical 9-axis head turn, full AIUEO mouth compatibility, 3 toggleable orange props (pendulum bags + head tangerine), 18 expressions, and 14 declarative motions (non-commercial fan-art).",
   "author": "Ronronner202",
   "license": "CC-BY-NC-ND-4.0",
   "characters": [
@@ -24,7 +24,7 @@
         "ja": "Doro シグネチャーモーション＆テーマ",
         "ko": "Doro 시그니처 모션 & 테마"
       },
-      "description": "10 playful Doro motion presets (dance, wave, peek stare, nod, shake, hop, shy fidget, tantrum, sleepy doze, 3D 9-axis orbit) + 3 pastel stage themes.",
+      "description": "14 playful Doro motion presets (dance, wave, peek stare, nod, shake, hop, shy fidget, tantrum, sleepy doze, 3D 9-axis orbit, wiggle spin, blep tease, sobbing wiggle, orange harvest cheer) + 3 pastel stage themes.",
       "entry": "plugins/doro-motions/plugin.json"
     }
   ]
