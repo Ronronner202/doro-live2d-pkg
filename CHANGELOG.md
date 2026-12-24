@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.0] - 2026-12-24
+
+### Added
+- **Pixel-Locked 3D Matte-Walnut Figure Stand (`prop_figure_stand` · `🪵 胡桃木底座`, default ON, toggleable)** — bringing Doro to **53 native RGBA layers**:
+  - Rendered at `zIndex: 0` right beneath Doro's soles with fine biscuit-walnut grain, chamfered upper bevel highlight, realistic dual-sole contact occlusion shadows, and soft ambient drop shadow.
+  - Because the stand lives inside Doro's own rig, her feet stay 0px locked to the stand with zero floating across every viewport aspect ratio, zoom level, and pan offset, while remaining one-click toggleable in the `props` panel.
+- **Primary Photorealistic Resident Stage Wallpaper (`doro_sunlit_desk` · `🍊 阳光木桌桌搭（常驻壁纸）`)**:
+  - Added a horizon-aligned (`y = 60.3%`) 16:9 photorealistic sunlit pale-oak windowsill desk backdrop (`plugins/doro-motions/themes/doro-sunlit-desk.webp`) with shallow-DOF cream linen curtains, a matte ceramic bowl of fresh tangerines (`欧润吉`), and pastel pink roses in a frosted vase — paired seamlessly with Doro's pixel-locked walnut stand.
+  - Kept `doro_sunlit_bokeh` (`✨ 橘影粉霞光斑`) as theme #2 (5 stage themes total) and bumped `characters/doro/rig.json` version to `1.5.0`.
+
 ## [1.4.0] - 2026-12-24
 
 ### Added

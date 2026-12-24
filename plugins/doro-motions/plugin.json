@@ -7,7 +7,7 @@
     "ja": "Doro シグネチャーモーション＆テーマ",
     "ko": "Doro 시그니처 모션 & 테마"
   },
-  "description": "15 playful Doro motion clips (including Cozy Idle & Blink loop) plus 4 stage themes featuring the horizon-free Sunlit Citrus & Rose Bokeh wallpaper.",
+  "description": "15 playful Doro motion clips (including Cozy Idle & Blink loop) plus 5 stage themes featuring the Sunlit Desk & Citrus Bokeh wallpapers.",
   "motions": [
     {
       "id": "doro_idle_blink",
@@ -2028,17 +2028,30 @@
   ],
   "themes": [
     {
+      "id": "doro_sunlit_desk",
+      "label": {
+        "zh-CN": "🍊 阳光木桌桌搭（常驻壁纸）",
+        "zh-TW": "🍊 陽光木桌桌搭（常駐桌布）",
+        "en": "🍊 Sunlit Desk Backdrop",
+        "ja": "🍊 陽だまり木製デスク（壁紙）",
+        "ko": "🍊 햇살 원목 데스크 (배경)"
+      },
+      "backgroundImage": "themes/doro-sunlit-desk.webp",
+      "backgroundCss": "linear-gradient(160deg, #faf7f4 0%, #f1e6da 52%, #e6d4c0 100%)",
+      "accent": "#F28CB1"
+    },
+    {
       "id": "doro_sunlit_bokeh",
       "label": {
-        "zh-CN": "🍊 橘影粉霞光斑（常驻壁纸）",
-        "zh-TW": "🍊 橘影粉霞光斑（常駐桌布）",
-        "en": "🍊 Citrus & Rose Bokeh",
-        "ja": "🍊 みかん＆薔薇ボケ（壁紙）",
-        "ko": "🍊 귤빛 장미 보케 (배경)"
+        "zh-CN": "✨ 橘影粉霞光斑",
+        "zh-TW": "✨ 橘影粉霞光斑",
+        "en": "✨ Citrus & Rose Bokeh",
+        "ja": "✨ みかん＆薔薇ボケ",
+        "ko": "✨ 귤빛 장미 보케"
       },
       "backgroundImage": "themes/doro-sunlit-bokeh.webp",
       "backgroundCss": "linear-gradient(155deg, #fbf4ee 0%, #f7e6e4 52%, #efe3df 100%)",
-      "accent": "#F28CB1"
+      "accent": "#FB923C"
     },
     {
       "id": "doro_sakura_cream",

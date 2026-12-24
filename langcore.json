@@ -4,7 +4,7 @@
     "zh-CN": "Doro · 3D 黏土精模角色包",
     "en": "Doro · 3D Vinyl Live2D Character Pack"
   },
-  "description": "52-layer 3D vinyl chibi Doro with true spherical 9-axis head turn, full AIUEO mouth compatibility, head tangerine prop, 19 expressions (including Big Grin), 15 motions (with Cozy Idle & Blink), and Sunlit Citrus & Rose Bokeh wallpaper.",
+  "description": "53-layer 3D vinyl chibi Doro with walnut figure stand, true spherical 9-axis head turn, full AIUEO mouth compatibility, head tangerine prop, 19 expressions, 15 motions, and Sunlit Desk resident wallpaper.",
   "author": "Ronronner202",
   "license": "CC-BY-NC-ND-4.0",
   "characters": [
@@ -24,7 +24,7 @@
         "ja": "Doro シグネチャーモーション＆テーマ",
         "ko": "Doro 시그니처 모션 & 테마"
       },
-      "description": "15 playful Doro motion presets (including Cozy Idle & Blink loop) + 4 stage themes with horizon-free Sunlit Citrus & Rose Bokeh resident wallpaper.",
+      "description": "15 playful Doro motion presets (including Cozy Idle & Blink loop) + 5 stage themes with Sunlit Desk & Citrus Bokeh resident wallpapers.",
       "entry": "plugins/doro-motions/plugin.json"
     }
   ]

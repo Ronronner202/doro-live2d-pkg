@@ -80,6 +80,19 @@
   },
   "props": [
     {
+      "id": "prop_figure_stand",
+      "icon": "🪵",
+      "attach": "head_float",
+      "label": {
+        "zh-CN": "胡桃木底座",
+        "zh-TW": "胡桃木底座",
+        "en": "Walnut Stand",
+        "ja": "くるみ台座",
+        "ko": "호두나무 받침대"
+      },
+      "keywords": "底座 木底座 手办底座 台座 支架 桌搭 stand base plinth pedestal walnut wood doro"
+    },
+    {
       "id": "prop_head_orange",
       "icon": "🍊",
       "attach": "head",
@@ -416,36 +429,36 @@
     "zh-CN": {
       "name": "Doro",
       "studioTitle": "Doro Studio",
-      "tagline": "3D 黏土质感 · 52 层全套表情精模",
-      "featureHint": "玫瑰发髻弹性晃动 · 19 套丰富表情（哭哭/大呲牙/吐舌/爱心/蚊香眼/墨镜等）",
+      "tagline": "3D 黏土质感 · 53 层全套表情精模",
+      "featureHint": "胡桃木底座防浮空 · 玫瑰发髻弹性晃动 · 19 套丰富表情（哭哭/大呲牙/吐舌/爱心/蚊香眼/墨镜等）",
       "keywords": "doro 多洛 桃乐丝 粉毛 黏土 哭哭 大呲牙 表情包 换角色 switch character"
     },
     "zh-TW": {
       "name": "Doro",
       "studioTitle": "Doro Studio",
-      "tagline": "3D 黏土質感 · 52 層全套表情精模",
-      "featureHint": "玫瑰髮髻彈性晃動 · 19 套豐富表情（哭哭/大齜牙/吐舌/愛心/蚊香眼/墨鏡等）",
+      "tagline": "3D 黏土質感 · 53 層全套表情精模",
+      "featureHint": "胡桃木底座防浮空 · 玫瑰髮髻彈性晃動 · 19 套豐富表情（哭哭/大齜牙/吐舌/愛心/蚊香眼/墨鏡等）",
       "keywords": "doro 多洛 桃樂絲 粉毛 黏土 哭哭 大齜牙 表情包 換角色 switch character"
     },
     "en": {
       "name": "Doro",
       "studioTitle": "Doro Studio",
-      "tagline": "3D Vinyl Chibi · 52 Parts · 19 Expressions",
-      "featureHint": "Bouncy rose bun + 19 expressive presets (Crying, Big Grin, Blep, Love, Angry, Sweat, Dizzy, Blank, Gloom, Cool Shades)",
+      "tagline": "3D Vinyl Chibi · 53 Parts · 19 Expressions",
+      "featureHint": "Walnut figure stand + bouncy rose bun + 19 expressive presets (Crying, Big Grin, Blep, Love, Angry, Sweat, Dizzy, Blank, Gloom, Cool Shades)",
       "keywords": "doro dorothy pink chibi vinyl meme crying grin blep shades switch character"
     },
     "ja": {
       "name": "Doro",
       "studioTitle": "Doro Studio",
-      "tagline": "3D フィギュア風 · 52パーツ · 19表情",
-      "featureHint": "バラお団子が弾み、泣き顔・ニカッと大歯・あっかんべー・ハート目・うずまき目・サングラスなど19表情に対応",
+      "tagline": "3D フィギュア風 · 53パーツ · 19表情",
+      "featureHint": "くるみ木台座・バラお団子が弾み、泣き顔・ニカッと大歯・あっかんべー・ハート目・うずまき目・サングラスなど19表情に対応",
       "keywords": "doro ドロ ドロシー ピンク フィギュア 表情 キャラ切替"
     },
     "ko": {
       "name": "Doro",
       "studioTitle": "Doro Studio",
-      "tagline": "3D 피규어풍 · 52파츠 · 19가지 표정",
-      "featureHint": "장미 번 흔들림과 울먹·활짝 잇몸미소·메롱·하트눈·빙글눈·선글라스 등 19종 표정 지원",
+      "tagline": "3D 피규어풍 · 53파츠 · 19가지 표정",
+      "featureHint": "호두나무 받침대·장미 번 흔들림과 울먹·활짝 잇몸미소·메롱·하트눈·빙글눈·선글라스 등 19종 표정 지원",
       "keywords": "doro 도로 도로롱 핑크 피규어 표정 캐릭터 전환"
     }
   }
