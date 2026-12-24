@@ -7,8 +7,190 @@
     "ja": "Doro シグネチャーモーション＆テーマ",
     "ko": "Doro 시그니처 모션 & 테마"
   },
-  "description": "14 playful Doro motion clips (dance, wave, peek stare, nod, shake, hop, shy fidget, tantrum, sleepy doze, 3D 9-axis orbit, wiggle spin, blep tease, sobbing wiggle, orange harvest cheer) plus 3 pastel stage themes.",
+  "description": "15 playful Doro motion clips (including Cozy Idle & Blink loop) plus 4 stage themes featuring the horizon-free Sunlit Citrus & Rose Bokeh wallpaper.",
   "motions": [
+    {
+      "id": "doro_idle_blink",
+      "icon": "✨",
+      "loop": true,
+      "label": {
+        "zh-CN": "软萌待机眨眼",
+        "zh-TW": "軟萌待機眨眼",
+        "en": "Cozy Idle & Blink",
+        "ja": "まったり待機まばたき",
+        "ko": "포근한 대기 깜빡임"
+      },
+      "keyframes": [
+        {
+          "t": 0.0,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosY": 0,
+            "ParamArmL": 0,
+            "ParamArmR": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0.04,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0
+          }
+        },
+        {
+          "t": 1.25,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": -5.5,
+            "ParamAngleY": 2.5,
+            "ParamAngleZ": -4.2,
+            "ParamBodyAngleX": -2.2,
+            "ParamBodyAngleZ": -2.0,
+            "ParamBodyPosY": 0.06,
+            "ParamArmL": 0.1,
+            "ParamArmR": -0.06,
+            "ParamEyeBallX": -0.24,
+            "ParamEyeBallY": 0.08,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0
+          }
+        },
+        {
+          "t": 2.02,
+          "ease": "easeInOut",
+          "params": {
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0
+          }
+        },
+        {
+          "t": 2.14,
+          "ease": "easeIn",
+          "params": {
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 0.0
+          }
+        },
+        {
+          "t": 2.34,
+          "ease": "easeOut",
+          "params": {
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0
+          }
+        },
+        {
+          "t": 3.0,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": -1.5,
+            "ParamAngleZ": 1.2,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0.6,
+            "ParamBodyPosY": -0.04,
+            "ParamArmL": -0.05,
+            "ParamArmR": -0.05,
+            "ParamEyeBallX": 0.05,
+            "ParamEyeBallY": 0.02
+          }
+        },
+        {
+          "t": 4.55,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 5.5,
+            "ParamAngleY": 2.8,
+            "ParamAngleZ": 4.4,
+            "ParamBodyAngleX": 2.2,
+            "ParamBodyAngleZ": 2.0,
+            "ParamBodyPosY": 0.07,
+            "ParamArmL": -0.06,
+            "ParamArmR": 0.11,
+            "ParamEyeBallX": 0.26,
+            "ParamEyeBallY": 0.09,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0
+          }
+        },
+        {
+          "t": 5.42,
+          "ease": "easeInOut",
+          "params": {
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0
+          }
+        },
+        {
+          "t": 5.54,
+          "ease": "easeIn",
+          "params": {
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 0.0
+          }
+        },
+        {
+          "t": 5.7,
+          "ease": "easeOut",
+          "params": {
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0
+          }
+        },
+        {
+          "t": 5.84,
+          "ease": "easeIn",
+          "params": {
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 0.0
+          }
+        },
+        {
+          "t": 6.04,
+          "ease": "easeOut",
+          "params": {
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0
+          }
+        },
+        {
+          "t": 6.75,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 1.8,
+            "ParamAngleY": -1.0,
+            "ParamAngleZ": 1.0,
+            "ParamBodyAngleX": 0.8,
+            "ParamBodyAngleZ": 0.4,
+            "ParamBodyPosY": -0.03,
+            "ParamArmL": -0.03,
+            "ParamArmR": 0.02,
+            "ParamEyeBallX": 0.04,
+            "ParamEyeBallY": 0.04
+          }
+        },
+        {
+          "t": 7.6,
+          "ease": "easeInOut",
+          "params": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamBodyPosY": 0,
+            "ParamArmL": 0,
+            "ParamArmR": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0.04,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0
+          }
+        }
+      ]
+    },
     {
       "id": "doro_happy_dance",
       "icon": "💃",
@@ -1845,6 +2027,19 @@
     }
   ],
   "themes": [
+    {
+      "id": "doro_sunlit_bokeh",
+      "label": {
+        "zh-CN": "🍊 橘影粉霞光斑（常驻壁纸）",
+        "zh-TW": "🍊 橘影粉霞光斑（常駐桌布）",
+        "en": "🍊 Citrus & Rose Bokeh",
+        "ja": "🍊 みかん＆薔薇ボケ（壁紙）",
+        "ko": "🍊 귤빛 장미 보케 (배경)"
+      },
+      "backgroundImage": "themes/doro-sunlit-bokeh.webp",
+      "backgroundCss": "linear-gradient(155deg, #fbf4ee 0%, #f7e6e4 52%, #efe3df 100%)",
+      "accent": "#F28CB1"
+    },
     {
       "id": "doro_sakura_cream",
       "label": {

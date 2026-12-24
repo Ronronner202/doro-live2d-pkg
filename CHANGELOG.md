@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.4.0] - 2026-12-24
+
+### Added
+- **Horizon-Free 16:9 Optical Bokeh Resident Stage Wallpaper (`doro_sunlit_bokeh` · `🍊 橘影粉霞光斑（常驻壁纸）`)**:
+  - Added an 85mm f/1.2 photorealistic shallow-DOF optical bokeh backdrop (`plugins/doro-motions/themes/doro-sunlit-bokeh.webp`) with zero floor/table horizon line (eliminating floating artifacts at any zoom, pan, or jump pose) and matching Doro's upper-left diffused daylight, framed softly by sunlit ripe tangerines (`欧润吉`) on the left and pastel blush-pink roses on the right.
+  - Registered as the #1 featured theme in `plugins/doro-motions/plugin.json` (4 stage themes total) and added direct `?stageTheme=...` links in `README.md` so opening the share URL automatically loads the resident wallpaper.
+- **New Universal Loop Motion (`doro_idle_blink` · `✨ 软萌待机眨眼` / Cozy Idle & Blink)**:
+  - Added a seamless 7.6s looping idle animation in `plugins/doro-motions/plugin.json` (15 motions total) combining soft marshmallow head/body sway, gentle curious eye glances, and natural single & double blinks without overriding mouth/brow/blush parameters so it stacks cleanly over any expression (Default, Big Grin, Crying, Blep, etc.).
+
 ## [1.3.0] - 2026-12-24
 
 ### Added

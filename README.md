@@ -2,9 +2,9 @@
 
 # Doro · Live2D 角色扩展包 (`doro-live2d-pkg`)
 
-**3D 黏土质感 · 52 层精细拆件 · 真球面九轴转头 · 19 套表情 · 14 套动作 · 头顶小橘子道具**
+**3D 黏土质感 · 52 层精细拆件 · 真球面九轴转头 · 19 套表情 · 15 套动作 · 橘影粉霞实拍光斑常驻壁纸**
 
-**[立即在 LangCore Live2D Studio 试玩（跟踪 main）](https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Ronronner202/doro-live2d-pkg)**　·　**[锁定 v1.3.0 版本打开](https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Ronronner202/doro-live2d-pkg@v1.3.0)**　·　**[国内站打开](https://live2d.misakamikoto.tech/?pkg=Ronronner202/doro-live2d-pkg)**
+**[立即试玩（自带橘影粉霞常驻壁纸）](https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Ronronner202/doro-live2d-pkg&stageTheme=Ronronner202/doro-live2d-pkg:doro-motions:theme:doro_sunlit_bokeh)**　·　**[锁定 v1.4.0 版本](https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Ronronner202/doro-live2d-pkg@v1.4.0&stageTheme=Ronronner202/doro-live2d-pkg@v1.4.0:doro-motions:theme:doro_sunlit_bokeh)**　·　**[国内站打开](https://live2d.misakamikoto.tech/?pkg=Ronronner202/doro-live2d-pkg&stageTheme=Ronronner202/doro-live2d-pkg:doro-motions:theme:doro_sunlit_bokeh)**
 
 <p align="center">
   <img src="./docs/doro-preview.png" alt="Doro 3D 黏土精模正面预览" width="38%" />
@@ -28,10 +28,10 @@
   - `🍊 头顶小橘子`：圆润 3D 黏土小橘子配双绿叶，接入独立 3D 九轴变形器紧贴头顶随转头同步透视！
 - **真 3D 球面九轴转头（`head9Axis` + `extended`）**：内置 10 组 3D 球面网格变形器与实时方向光阴影（刘海投影、后发投影、暖灰紫下颌投影、躯干微转），全方向转头立体饱满、发缝零白边、颈部与双臂大幅运动零缝隙。
 - **19 套表情预设**：8 套工作台标准内置表情 + 11 套 Doro 专属定制表情（`委屈哭哭`、`大呲牙`、`俏皮吐舌`、`心动爱心`、`欧皇闪耀`、`气鼓鼓`、`流汗无语`、`晕头转向`、`呆滞放空`、`阴沉黑化`、`墨镜大佬`），全部兼容 `闭 / A / I / U / E / O` 口型与面捕口型联动。
-- **14 套零代码声明式招牌动作 + 3 套粉彩舞台主题**（随 `?pkg=` 自动加载，无需沙箱授权弹窗，在工作台「扩展中心」面板一键播放）：
-  - 循环动作：`💃 Doro 快乐摇摆`、`🎉 原地蹦跶欢呼`、`😳 害羞扭捏贴贴`、`💤 犯困打瞌睡`、`🌀 3D 九轴全景展示`、`✨ 开心摇摆转圈`、`😛 卖萌吐舌摇`、`🥺 委屈抽泣晃`、`🍊 橘子丰收舞`
+- **15 套零代码声明式招牌动作 + 4 套舞台主题（含无地平线浅景深 16:9 橘影粉霞常驻壁纸）**（随 `?pkg=` 自动加载，无需沙箱授权弹窗，在工作台「扩展中心」面板一键切换/播放）：
+  - 循环动作：`✨ 软萌待机眨眼`（不覆盖嘴型，可叠加任意表情）、`💃 Doro 快乐摇摆`、`🎉 原地蹦跶欢呼`、`😳 害羞扭捏贴贴`、`💤 犯困打瞌睡`、`🌀 3D 九轴全景展示`、`✨ 开心摇摆转圈`、`😛 卖萌吐舌摇`、`🥺 委屈抽泣晃`、`🍊 橘子丰收舞`
   - 单次互动：`👋 挥手打招呼`、`👀 凑近贴贴盯`、`👍 疯狂点头赞同`、`🙅 拼命摇头拒绝`、`💢 气鼓鼓跺脚`
-  - 舞台主题：`樱花奶霜`、`丁香梦境`、`橘子晚霞`
+  - 舞台主题：`🍊 橘影粉霞光斑（常驻壁纸）`、`樱花奶霜`、`丁香梦境`、`橘子晚霞`
 - **5 语言文案支持**：`简体中文` / `繁體中文` / `English` / `日本語` / `한국어`。
 
 ## 目录结构
@@ -52,19 +52,21 @@ doro-live2d-pkg/
 │       └── parts/                # 52 张原生透明 RGBA 部件 PNG (全 ASCII 命名)
 └── plugins/
     └── doro-motions/
-        └── plugin.json           # 14 套 Doro 招牌动作时间轴 + 3 套粉彩舞台主题
+        ├── plugin.json           # 15 套 Doro 招牌动作时间轴 + 4 套舞台主题
+        └── themes/
+            └── doro-sunlit-bokeh.webp # 无地平线浅景深 16:9 橘影粉霞常驻壁纸
 ```
 
 ## 使用方式
 
 ### 1. 在线免部署加载（推荐）
 
-- **跟踪最新 `main` 分支**：
-  `https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Ronronner202/doro-live2d-pkg`
-- **锁定不可变发行版本（`v1.3.0`）**：
-  `https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Ronronner202/doro-live2d-pkg@v1.3.0`
+- **跟踪最新 `main` 分支（自动应用橘影粉霞常驻壁纸）**：
+  `https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Ronronner202/doro-live2d-pkg&stageTheme=Ronronner202/doro-live2d-pkg:doro-motions:theme:doro_sunlit_bokeh`
+- **锁定不可变发行版本（`v1.4.0`）**：
+  `https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Ronronner202/doro-live2d-pkg@v1.4.0&stageTheme=Ronronner202/doro-live2d-pkg@v1.4.0:doro-motions:theme:doro_sunlit_bokeh`
 - **国内站访问**：
-  `https://live2d.misakamikoto.tech/?pkg=Ronronner202/doro-live2d-pkg`
+  `https://live2d.misakamikoto.tech/?pkg=Ronronner202/doro-live2d-pkg&stageTheme=Ronronner202/doro-live2d-pkg:doro-motions:theme:doro_sunlit_bokeh`
 
 ### 2. 本地 Studio 测试
 
