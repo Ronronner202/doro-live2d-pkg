@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.0] - 2026-12-24
+
+### Added
+- **New custom expression `grin` (`大呲牙` / Big Grin)** — bringing Doro to **19 expressions** and **52 native RGBA layers**:
+  - `mouth_grin_teeth` (`role: "mouth_closed"`): cute compact Nendoroid tampo-print rounded 4-tooth grin synced to `doro_mouth_3d` (upgraded to `6×6` 3D lattice) with automatic fade-out on AIUEO vowels and live speech lip-sync (zero mouth overlap).
+  - `brow_R_grin` & `brow_L_grin` (`role: "brow"`, `side: "R"/"L"`): silky curved joyful brow arches tracked by `doro_eyes_3d` and live brow parameters.
+  - `expr_grin_blush` (`role: "face_extra"`): smooth airbrushed warm peachy-coral cheek blush tracked by `doro_face_3d`.
+- Bumped `characters/doro/rig.json` version to `1.3.0` and updated 5-language `pack.json` copy and package metadata.
+
 ## [1.2.1] - 2026-12-24
 
 ### Changed

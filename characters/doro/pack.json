@@ -125,6 +125,42 @@
       }
     },
     {
+      "id": "grin",
+      "name": "Big Grin",
+      "nameZh": "大呲牙",
+      "accent": "#FB923C",
+      "description": "经典 Doro 软萌咧嘴大白牙 + 弯弯开心眉 + 柔雾桃粉腮红",
+      "keywords": "呲牙 大呲牙 咧嘴 咧嘴笑 大白牙 傻乐 得意 绷不住 乐 grin teeth toothy smile meme doro",
+      "params": {
+        "ParamEyeLOpen": 1.08,
+        "ParamEyeROpen": 1.08,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallY": 0.08,
+        "ParamBrowLY": 0.08,
+        "ParamBrowRY": 0.08,
+        "ParamBrowLAngle": 0,
+        "ParamBrowRAngle": 0,
+        "ParamBrowLForm": 0,
+        "ParamBrowRForm": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0.36,
+        "ParamCheekPuff": 0.35,
+        "ParamCheek": 0,
+        "ParamAngleY": 3,
+        "ParamAngleZ": -3
+      },
+      "partVisibility": {
+        "mouth_grin_teeth": true,
+        "mouth_closed": false,
+        "brow_R_grin": true,
+        "brow_L_grin": true,
+        "brow_R": false,
+        "brow_L": false,
+        "expr_grin_blush": true
+      }
+    },
+    {
       "id": "blep",
       "name": "Blep",
       "nameZh": "俏皮吐舌",
@@ -380,36 +416,36 @@
     "zh-CN": {
       "name": "Doro",
       "studioTitle": "Doro Studio",
-      "tagline": "3D 黏土质感 · 47 层全套表情精模",
-      "featureHint": "玫瑰发髻弹性晃动 · 18 套丰富表情（哭哭/吐舌/爱心/蚊香眼/墨镜等）",
-      "keywords": "doro 多洛 桃乐丝 粉毛 黏土 哭哭 表情包 换角色 switch character"
+      "tagline": "3D 黏土质感 · 52 层全套表情精模",
+      "featureHint": "玫瑰发髻弹性晃动 · 19 套丰富表情（哭哭/大呲牙/吐舌/爱心/蚊香眼/墨镜等）",
+      "keywords": "doro 多洛 桃乐丝 粉毛 黏土 哭哭 大呲牙 表情包 换角色 switch character"
     },
     "zh-TW": {
       "name": "Doro",
       "studioTitle": "Doro Studio",
-      "tagline": "3D 黏土質感 · 47 層全套表情精模",
-      "featureHint": "玫瑰髮髻彈性晃動 · 18 套豐富表情（哭哭/吐舌/愛心/蚊香眼/墨鏡等）",
-      "keywords": "doro 多洛 桃樂絲 粉毛 黏土 哭哭 表情包 換角色 switch character"
+      "tagline": "3D 黏土質感 · 52 層全套表情精模",
+      "featureHint": "玫瑰髮髻彈性晃動 · 19 套豐富表情（哭哭/大齜牙/吐舌/愛心/蚊香眼/墨鏡等）",
+      "keywords": "doro 多洛 桃樂絲 粉毛 黏土 哭哭 大齜牙 表情包 換角色 switch character"
     },
     "en": {
       "name": "Doro",
       "studioTitle": "Doro Studio",
-      "tagline": "3D Vinyl Chibi · 47 Parts · 18 Expressions",
-      "featureHint": "Bouncy rose bun + 18 expressive presets (Crying, Blep, Love, Angry, Sweat, Dizzy, Blank, Gloom, Cool Shades)",
-      "keywords": "doro dorothy pink chibi vinyl meme crying blep shades switch character"
+      "tagline": "3D Vinyl Chibi · 52 Parts · 19 Expressions",
+      "featureHint": "Bouncy rose bun + 19 expressive presets (Crying, Big Grin, Blep, Love, Angry, Sweat, Dizzy, Blank, Gloom, Cool Shades)",
+      "keywords": "doro dorothy pink chibi vinyl meme crying grin blep shades switch character"
     },
     "ja": {
       "name": "Doro",
       "studioTitle": "Doro Studio",
-      "tagline": "3D フィギュア風 · 47パーツ · 18表情",
-      "featureHint": "バラお団子が弾み、泣き顔・あっかんべー・ハート目・うずまき目・サングラスなど18表情に対応",
+      "tagline": "3D フィギュア風 · 52パーツ · 19表情",
+      "featureHint": "バラお団子が弾み、泣き顔・ニカッと大歯・あっかんべー・ハート目・うずまき目・サングラスなど19表情に対応",
       "keywords": "doro ドロ ドロシー ピンク フィギュア 表情 キャラ切替"
     },
     "ko": {
       "name": "Doro",
       "studioTitle": "Doro Studio",
-      "tagline": "3D 피규어풍 · 47파츠 · 18가지 표정",
-      "featureHint": "장미 번 흔들림과 울먹·메롱·하트눈·빙글눈·선글라스 등 18종 표정 지원",
+      "tagline": "3D 피규어풍 · 52파츠 · 19가지 표정",
+      "featureHint": "장미 번 흔들림과 울먹·활짝 잇몸미소·메롱·하트눈·빙글눈·선글라스 등 19종 표정 지원",
       "keywords": "doro 도로 도로롱 핑크 피규어 표정 캐릭터 전환"
     }
   }
